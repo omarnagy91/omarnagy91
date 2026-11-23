@@ -14,12 +14,14 @@ I own the path from a business workflow to working software: data model, backend
 - **[MedPrüf](https://omargnagy.com/work/medpruef):** my own medical exam-prep product, with adaptive study, a maintained question bank and payment/access workflows.
 - **[Harmonia](https://omargnagy.com/work/harmonia):** delivered client build for Arabic salon operations, with owner-managed settings and feedback-driven iteration.
 - **[UTURN](https://omargnagy.com/work/uturn):** client build: bilingual website and owner-managed content system.
+- **[BlinkOS](https://omargnagy.com/work/blink):** my own product: the operating system for cafes and small venues in Egypt. Menu, ordering, a card that remembers your customers, and one customer base the venue owns.
 - **[RetailOS](https://omargnagy.com/work/retailos)** and **[Bridge Sourcing](https://omargnagy.com/work/bridge):** paused own projects retained as engineering case studies.
 
 ## Open source
 
 - **[llm-eval-ci](https://github.com/omarnagy91/llm-eval-ci):** regression tests and CI quality gates for LLM applications.
 - **[Mnemonic](https://github.com/omarnagy91/mnemonic):** self-hosted layered memory for AI agents.
+- **[legal-intake-mcp](https://github.com/omarnagy91/legal-intake-mcp):** Arabic and English contract intake for MCP: cited clauses, Hijri and Gregorian deadlines, parties, concept search. Extracts and cites, never advises.
 
 ## Work with me
 
