@@ -1,6 +1,6 @@
 # Omar G. Nagy
 
-**Product Engineer. Interfaces, databases, integrations and AI workflows.**
+**Founder, NeuraScale. I build systems that bring a business its audience and turn that audience into paying customers.**
 
 Founder of [NeuraScale](https://www.neurascale.org). Based in Egypt, Cairo time (Africa/Cairo). Availability by arrangement.
 
