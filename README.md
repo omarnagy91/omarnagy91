@@ -2,6 +2,8 @@
 
 **Founder, NeuraScale. I build systems that bring a business its audience and turn that audience into paying customers.**
 
+I run them with a small team of agents instead of staff.
+
 Founder of [NeuraScale](https://www.neurascale.org). Based in Egypt, Cairo time (Africa/Cairo). Availability by arrangement.
 
 ## What I build
